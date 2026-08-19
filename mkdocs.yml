@@ -1,4 +1,52 @@
 site_name: My Docs
 
-Notebooklm:
-  - chatPersona
+nav:
+  - Notebooklm:
+    - Sample System Design: 01_system_design.md
+    - State: 02_state.md
+    - Advisor: 03_advisor.md
+    - Tutor: 04_tutor.md
+    - Editor: 05_editor.md
+    - Roommate: 06_roommate.md
+    - Learning Principles: 07_learning_principles.md
+    - Assessment: 08_assessment.md
+    - Home: index.md
+    - State Reference: State.md
+
+
+markdown_extensions:
+  - md_in_html
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - tables
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.tabs.sticky
+    - navigation.expand
+    - navigation.path
+    - toc.follow
+#    - toc.integrate
+#    - header.autohide
+extra_css:
+  - css/custom.css
